@@ -21,6 +21,15 @@ the port was being written. Not every test was repeated on the final build.
 | Infrared > Learn Remote | signal shown as Samsung32 on the board |
 | Wi-Fi pause and restore around `ir rx` | 12 cycles, no restarts, network visible again |
 
+## Release image, written to address 0 (2026-12-23)
+
+| Feature | How |
+|---|---|
+| First boot, setup wizard, menu | on the board |
+| Wi-Fi scan, Bluetooth LE scan | serial console, 5 networks, more than 350 packets |
+| Access point `GhostNet` | seen from a computer, also after `ir rx` |
+| Infrared receive | started and timed out with no false signals; remote not used |
+
 ## Not tested
 
 - SD card, GPS receiver, ENV III sensor: no modules were available.

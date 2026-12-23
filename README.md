@@ -14,7 +14,7 @@ GhostESP is developed by the GhostESP-Revival team and contributors. All of the 
 |---|---|
 | Upstream base | `Development-deki` at commit `cbd789f0c` |
 | Toolchain | ESP-IDF v6.1 |
-| Release | none yet, build from source |
+| Release | `v2.2.3-pre4+sticks3.1` |
 | Patches | 4, in `patches/` |
 | Application size | about 3.7 MB of a 4.1 MB application partition |
 | Hardware tested on | one M5Stack StickS3 |
@@ -39,12 +39,23 @@ The rest of GhostESP's features are built from upstream as they are and were not
 ## Requirements
 
 - An M5Stack StickS3 and a USB data cable;
-- Linux, `git`, Python 3 and ESP-IDF v6.1 to build;
-- [esptool](https://github.com/espressif/esptool) 5 or later (`pip install esptool`) to write the firmware.
+- [esptool](https://github.com/espressif/esptool) 5 or later (`pip install esptool`) to write the firmware;
+- to build from source: Linux, `git`, Python 3 and ESP-IDF v6.1.
 
 ## Installation
 
 Writing the full image replaces the firmware on the board and erases its settings. To be able to go back, make a backup first: see [docs/flashing.md](docs/flashing.md).
+
+### Write the prebuilt firmware
+
+Download `Ghost_ESP_IDF_FULL.bin` and `SHA256SUMS` from the [Releases page](https://github.com/chinderdelis/ghostesp-m5stack-sticks3/releases), then:
+
+```sh
+sha256sum -c --ignore-missing SHA256SUMS
+esptool --chip esp32s3 -p /dev/ttyACM0 write-flash 0x0 Ghost_ESP_IDF_FULL.bin
+```
+
+### Or build from source
 
 ```sh
 git clone -b v6.1 --depth 1 --recursive https://github.com/espressif/esp-idf.git ~/esp-idf
@@ -62,6 +73,10 @@ cd ghostesp-m5stack-sticks3
 If the port does not appear, hold the power button with USB connected until the green LED blinks. After writing, press it once to start the firmware.
 
 ## Usage
+
+### First start
+
+On a freshly written board GhostESP opens its setup wizard. In the text fields, confirm with the enter symbol to go on: Back reopens the keyboard.
 
 ### Keys
 
