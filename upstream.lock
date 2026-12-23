@@ -1,0 +1,6 @@
+repo=GhostESP-Revival/GhostESP
+branch=Development-deki
+commit=cbd789f0ca8503385d666c41bf708e0b4cb701a8
+esp_idf=v6.1
+device=M5Stack StickS3
+config=configs/sdkconfig.m5sticks3
