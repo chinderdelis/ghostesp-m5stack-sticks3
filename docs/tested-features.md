@@ -17,7 +17,7 @@ the port was being written. Not every test was repeated on the final build.
 | Bluetooth LE scan | `blescan -r`, 367 packets |
 | Web interface | page opened from a computer |
 | Infrared transmit | `TURNHISTVOFF` turned a TV off |
-| Infrared receive | Samsung remote at about 1 m: 7 of 8 presses decoded with `ir rx` |
+| Infrared receive | Samsung remote at about 1 m, volume up and down decoded with `ir rx` |
 | Infrared > Learn Remote | signal shown as Samsung32 on the board |
 | Wi-Fi pause and restore around `ir rx` | 12 cycles, no restarts, network visible again |
 

@@ -7,6 +7,7 @@ GhostESP is developed by the GhostESP-Revival team and contributors. All of the 
 - Upstream project: <https://github.com/GhostESP-Revival/GhostESP>
 - Documentation: <https://docs.ghostesp.net>
 - Upstream request for this board: [GhostESP-Revival/GhostESP#306](https://github.com/GhostESP-Revival/GhostESP/issues/306)
+- Pull request for this board: [GhostESP-Revival/GhostESP#465](https://github.com/GhostESP-Revival/GhostESP/pull/465)
 
 ## Status
 
