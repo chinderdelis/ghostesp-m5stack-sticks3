@@ -172,6 +172,8 @@ GPL-3.0, the same as GhostESP. See `LICENSE` and `NOTICE.md`.
 
 The GhostESP name is used here to describe compatibility, following the project's [brand guidelines](https://github.com/GhostESP-Revival/GhostESP/blob/Development-deki/BRAND_GUIDELINES.md).
 
+StickS3 port by [Antonino Albanese (chinderdelis)](https://github.com/chinderdelis).
+
 ---
 
 ## Italiano
