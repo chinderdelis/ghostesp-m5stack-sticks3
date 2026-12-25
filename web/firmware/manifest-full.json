@@ -1,0 +1,16 @@
+{
+  "name": "GhostESP for M5Stack StickS3",
+  "version": "v2.2.3-pre4+sticks3.1",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "Ghost_ESP_IDF_FULL.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

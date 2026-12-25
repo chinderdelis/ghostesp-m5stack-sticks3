@@ -3,6 +3,15 @@
 The board appears as `/dev/ttyACM0` on Linux (check with `ls -l /dev/serial/by-id`).
 Commands use esptool 5; on esptool 4 the names use underscores (`write_flash`).
 
+## Web flasher
+
+Open <https://ghostesp-m5stack-sticks3.pages.dev> with Chrome or Edge on a computer, connect the board and choose:
+
+- **First install**: writes the merged image and erases the saved settings.
+- **Update**: writes the four separate images below; leave *Erase device* unticked to keep the settings.
+
+The rest of this page covers the command line.
+
 ## If the port does not appear
 
 With USB connected, hold the power button until the green LED blinks. The board

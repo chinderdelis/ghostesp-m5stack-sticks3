@@ -2,6 +2,20 @@
 
 Unofficial board-support port of [GhostESP](https://github.com/GhostESP-Revival/GhostESP) to the M5Stack StickS3 (ESP32-S3, 135x240 display, two keys, infrared).
 
+## Install from your browser
+
+### **[Open the web flasher](https://ghostesp-m5stack-sticks3.pages.dev)**
+
+No tools to install: the page writes the firmware over USB.
+
+1. Open the page with **Chrome or Edge on a computer**.
+2. Connect the StickS3 with a USB data cable.
+3. Choose **First install** (board running other firmware: replaces it and **erases the saved settings**) or **Update** (board already running this port: leave *Erase device* unticked to keep the settings).
+4. Pick the serial port and confirm. If the port does not appear, hold the power button until the green LED blinks and try again.
+5. When writing ends, press the power button once. Join the Wi-Fi network `GhostNet` (password `GhostNet`) and open <http://192.168.4.1>.
+
+To be able to go back to the previous firmware, [make a backup first](docs/flashing.md).
+
 GhostESP is developed by the GhostESP-Revival team and contributors. All of the firmware's features are their work; this repository only adds what is needed to run it on one more board. It is a community project and is not affiliated with or endorsed by GhostESP-Revival, M5Stack or Espressif.
 
 - Upstream project: <https://github.com/GhostESP-Revival/GhostESP>
@@ -40,10 +54,13 @@ The rest of GhostESP's features are built from upstream as they are and were not
 ## Requirements
 
 - An M5Stack StickS3 and a USB data cable;
-- [esptool](https://github.com/espressif/esptool) 5 or later (`pip install esptool`) to write the firmware;
+- for the [web flasher](#install-from-your-browser): Chrome or Edge on a computer;
+- for the command line: [esptool](https://github.com/espressif/esptool) 5 or later (`pip install esptool`);
 - to build from source: Linux, `git`, Python 3 and ESP-IDF v6.1.
 
 ## Installation
+
+The simplest way is the [web flasher](#install-from-your-browser). The alternatives are below.
 
 Writing the full image replaces the firmware on the board and erases its settings. To be able to go back, make a backup first: see [docs/flashing.md](docs/flashing.md).
 
@@ -128,7 +145,8 @@ Pins are in [docs/pinout.md](docs/pinout.md), hardware notes in [docs/hardware.m
 
 ```text
 patches/        the port, as four patches on top of the locked upstream commit
-scripts/        bootstrap.sh, apply-patches.sh, build.sh, flash.sh
+scripts/        bootstrap.sh, apply-patches.sh, build.sh, flash.sh, deploy-web.sh
+web/            web flasher page, published on Cloudflare Pages
 docs/           hardware, pinout, flashing, SD card, tested features, known issues
 upstream.lock   upstream repository, branch, commit, toolchain and board profile
 LICENSE         GPL-3.0
@@ -149,7 +167,8 @@ GPL-3.0, the same as GhostESP. See `LICENSE` and `NOTICE.md`.
 
 - [GhostESP: Revival](https://github.com/GhostESP-Revival/GhostESP), maintained by [jaylikesbunda](https://github.com/jaylikesbunda) with its contributors;
 - [Spooks4576](https://github.com/Spooks4576), original GhostESP developer;
-- everyone listed in the [upstream credits](https://github.com/GhostESP-Revival/GhostESP#credits).
+- everyone listed in the [upstream credits](https://github.com/GhostESP-Revival/GhostESP#credits);
+- [ESP Web Tools](https://github.com/esphome/esp-web-tools), used by the web flasher.
 
 The GhostESP name is used here to describe compatibility, following the project's [brand guidelines](https://github.com/GhostESP-Revival/GhostESP/blob/Development-deki/BRAND_GUIDELINES.md).
 
@@ -158,6 +177,8 @@ The GhostESP name is used here to describe compatibility, following the project'
 ## Italiano
 
 Porting non ufficiale di [GhostESP](https://github.com/GhostESP-Revival/GhostESP) per la scheda M5Stack StickS3 (ESP32-S3). Il firmware e le sue funzioni sono opera degli autori di GhostESP; qui c'è solo il supporto per questa scheda.
+
+**Installazione dal browser:** apri <https://ghostesp-m5stack-sticks3.pages.dev> con Chrome o Edge su un computer, collega la scheda con un cavo USB dati e scegli *First install* (primo uso, cancella le impostazioni) o *Update* (aggiornamento, lascia vuota la casella *Erase device*). Se la porta non compare, tieni premuto il tasto di accensione finché il LED verde lampeggia; a fine scrittura premilo una volta.
 
 Provati: schermo, tasti, tastiera, PIN, batteria, accelerometro, scansione WiFi e Bluetooth, pagina web, BadUSB come tastiera USB, infrarossi in trasmissione e in ricezione. Non provati: scheda SD, GPS e sensore ENV III.
 

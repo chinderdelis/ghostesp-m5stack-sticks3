@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GhostESP web flasher for M5Stack StickS3</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; background: #111; color: #eee; }
+  a { color: #9cf; }
+  section { border: 1px solid #444; border-radius: 8px; padding: 0 1rem 1rem; margin: 1rem 0; }
+  button { font: inherit; padding: .5rem 1rem; cursor: pointer; }
+  code { background: #222; padding: 0 .25rem; border-radius: 4px; }
+  .warn { border-color: #c90; }
+</style>
+</head>
+<body>
+<h1>GhostESP for M5Stack StickS3</h1>
+<p>Web flasher for version <strong>v2.2.3-pre4+sticks3.1</strong>. Unofficial community build of
+<a href="https://github.com/GhostESP-Revival/GhostESP">GhostESP</a>, not affiliated with or endorsed by
+GhostESP-Revival, M5Stack or Espressif.</p>
+
+<h2>How to use it</h2>
+<ol>
+  <li>Open this page with <strong>Chrome or Edge on a computer</strong>. Other browsers and phones cannot open the USB port.</li>
+  <li>Connect the StickS3 with a USB <strong>data</strong> cable.</li>
+  <li>Choose <strong>First install</strong> or <strong>Update</strong> below and press its button.</li>
+  <li>Pick the serial port of the board, then confirm the installation.
+    If the port does not appear, hold the power button until the green LED blinks and try again.</li>
+  <li>When writing ends, press the power button once. Join the Wi-Fi network <code>GhostNet</code>
+    (password <code>GhostNet</code>) and open <a href="http://192.168.4.1">http://192.168.4.1</a>.</li>
+</ol>
+
+<section class="warn">
+<h2>First install</h2>
+<p>For a board running any other firmware. It <strong>replaces the firmware and erases the saved settings</strong>.
+<a href="https://github.com/chinderdelis/ghostesp-m5stack-sticks3/blob/main/docs/flashing.md">Make a backup first</a>
+if you want to go back. You can tick <em>Erase device</em> to wipe the whole flash.</p>
+<p><esp-web-install-button manifest="firmware/manifest-full.json">
+  <button slot="activate">First install</button>
+  <span slot="unsupported">This browser cannot flash. Use Chrome or Edge on a computer.</span>
+  <span slot="not-allowed">Open this page over HTTPS.</span>
+</esp-web-install-button></p>
+</section>
+
+<section>
+<h2>Update</h2>
+<p>Only for a board that already runs this GhostESP port. <strong>Leave <em>Erase device</em> unticked</strong>
+to keep the settings.</p>
+<p><esp-web-install-button manifest="firmware/manifest-update.json">
+  <button slot="activate">Update</button>
+  <span slot="unsupported">This browser cannot flash. Use Chrome or Edge on a computer.</span>
+  <span slot="not-allowed">Open this page over HTTPS.</span>
+</esp-web-install-button></p>
+</section>
+
+<h2>Keys</h2>
+<p>Front key: short press selects, hold moves up. Side key: short press moves down, hold goes back.</p>
+
+<h2>Caution</h2>
+<p>The firmware turns on the 5 V output: do not power the board from the Grove connector while it is running.
+Change the default Wi-Fi password if others are nearby. Scan or test only networks and devices you own or are
+authorised to test.</p>
+
+<h2>Italiano</h2>
+<p>Apri la pagina con Chrome o Edge su un computer, collega la StickS3 con un cavo USB dati e scegli
+<em>First install</em> (primo uso: sostituisce il firmware e cancella le impostazioni) oppure <em>Update</em>
+(aggiornamento: lascia vuota la casella <em>Erase device</em>). Se la porta non compare, tieni premuto il tasto
+di accensione finché il LED verde lampeggia. Alla fine premi il tasto una volta.</p>
+
+<p>Source, patches and license (GPL-3.0):
+<a href="https://github.com/chinderdelis/ghostesp-m5stack-sticks3">github.com/chinderdelis/ghostesp-m5stack-sticks3</a></p>
+</body>
+</html>
