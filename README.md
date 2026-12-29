@@ -165,6 +165,7 @@ GPL-3.0, the same as GhostESP. See `LICENSE` and `NOTICE.md`.
 
 ## Credits
 
+- [chinderdelis](https://github.com/chinderdelis): the M5Stack StickS3 board support and the web flasher;
 - [GhostESP: Revival](https://github.com/GhostESP-Revival/GhostESP), maintained by [jaylikesbunda](https://github.com/jaylikesbunda) with its contributors;
 - [Spooks4576](https://github.com/Spooks4576), original GhostESP developer;
 - everyone listed in the [upstream credits](https://github.com/GhostESP-Revival/GhostESP#credits);
